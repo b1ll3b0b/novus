@@ -220,4 +220,4 @@ It checks JSON validity, required keys, box geometry, the `textureOffset` vs `uv
 - OptiFine CEM animation — https://optifine.readthedocs.io/cem_animation.html
 - EMF FEATURES.md — https://github.com/Traben-0/Entity_Model_Features/blob/master/FEATURES.md
 - EMF annotated model spec — https://github.com/Traben-0/Entity_Model_Features/blob/master/.github/emf_model.txt
-- Wynem CEM tools/docs — https://wynem.com/cem/ , https://wynem.com/cemanimation/
+- Wynem CEM tools/docs — https://ewanhowell.com/cem/ , https://ewanhowell.com/cem/animation/
